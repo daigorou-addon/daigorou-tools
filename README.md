@@ -30,8 +30,23 @@ Daigorou-Tools は、自作のWebツール・Chrome拡張機能・Windowsソフ�
 | [TimelineMaker（年表メーカー）](https://daigorou-addon.github.io/timelinemaker/) | 出来事と年を入力するだけで、年表画像を作成できるツール |
 | [ScheduleMaker（スケジュールメーカー）](https://daigorou-addon.github.io/schedulemaker/) | 週間・月間のスケジュール表を作成し、画像として保存できるツール |
 | [LuckyDraw（各種抽選ツール）](https://daigorou-addon.github.io/lucky-draw/) | ルーレット・あみだくじ・レース・くじ引き・ダーツ・スロット・チーム分けができる抽選ツール集 |
+| [Textbox](https://daigorou-addon.github.io/textbox/) | 文字数カウント・全角半角/半角カナ変換・文字装飾・縦書き画像化・ふりがな付けができるテキストツール集 |
+| [PDF Tools（PDFツール）](https://daigorou-addon.github.io/pdf-tools/) | PDFの結合・分割・回転・画像変換などをブラウザ内で処理するツール集 |
+| [WorldClock（世界時計）](https://daigorou-addon.github.io/worldclock/) | 世界の主要都市の現在時刻を一覧表示。自分の地域を先頭に表示し、カードの並べ替えもできるツール |
 
 ※スマホのBraveブラウザでは、シールド（ライオンマーク）をオフにしないと正常に動作しない場合があります。
+
+#### データサイト
+
+配信・スポーツ・毎日の記念日など、データを集めて見やすくまとめたサイトです。
+
+| サイト | 内容 |
+| --- | --- |
+| [LiveScope](https://livescope.pages.dev/) | ライブ配信情報ポータル（Twitch/Kick/ツイキャス/FC2） |
+| [LiveScope World](https://daigorou-addon.github.io/livescope-world/) | Twitch/Kickのランキング詳細（世界版） |
+| [SumoScope](https://daigorou-addon.github.io/sumo-scope/) | 大相撲の番付・星取表・取組・力士の成績 |
+| [MLBScopeJAPAN](https://daigorou-addon.github.io/mlb-scope-japan/) | 日本生まれのメジャーリーガーの成績・ランキング |
+| [今日は何の日スコープ](https://daigorou-addon.github.io/day-scope/) | その日の記念日・出来事・生まれた人を1年分 |
 
 #### Chrome拡張機能
 
@@ -45,6 +60,7 @@ Chromeウェブストアからワンクリックで導入できます。
 | [X Repost Collapser](https://chromewebstore.google.com/detail/hnbjoaecldhkombolofpclgllfpgfhhi) | X(Twitter)のリポストをタイムラインで折りたたむ |
 | [PPP Live Alert](https://chromewebstore.google.com/detail/ghkobnmkiieaaolppjlgbmhbdlnjgfjc) | YouTube / Kick / Twitch / FC2の配信を通知 |
 | [Live Comment Search](https://chromewebstore.google.com/detail/ccbcmlofkmamdbfabkmjmnmbmikjnodb) | YouTube / Twitch / Kick / FC2のコメントを検索 |
+| [Pet Buddy](https://chromewebstore.google.com/detail/ogliaemcpnepgocgphenpnagfphbmfgk) | 画面内でペットを飼って育てる |
 
 #### Windowsソフト
 
@@ -57,6 +73,7 @@ GitHub Releases から無料でダウンロードできます。
 | [RelationGraph](https://github.com/daigorou-addon/RelationGraph/releases) | 相関図作成（デスクトップ版） |
 | [BracketMaker](https://github.com/daigorou-addon/BracketMaker/releases) | トーナメント表作成（デスクトップ版） |
 | [FloorPlanStudio](https://github.com/daigorou-addon/FloorPlanStudio/releases) | 間取り図作成（デスクトップ版） |
+| [DeskPet](https://github.com/daigorou-addon/DeskPet/releases) | デスクトップで猫を飼う |
 
 ### サイトの仕様
 
@@ -99,8 +116,23 @@ No install or upload needed. Everything is processed in your browser and nothing
 | [TimelineMaker](https://daigorou-addon.github.io/timelinemaker/) | Create a timeline image just by entering events and years |
 | [ScheduleMaker](https://daigorou-addon.github.io/schedulemaker/) | Create weekly and monthly schedule tables and save them as images |
 | [LuckyDraw](https://daigorou-addon.github.io/lucky-draw/) | Draw tools: roulette, ladder lottery, race, lucky draw, darts, slots and team splitting |
+| [Textbox](https://daigorou-addon.github.io/textbox/) | A set of text tools: character counter, full-width/half-width and half-width kana conversion, text decoration, vertical-text images and furigana |
+| [PDF Tools](https://daigorou-addon.github.io/pdf-tools/) | PDF tools to merge, split, rotate and convert pages to images, all processed in your browser |
+| [WorldClock](https://daigorou-addon.github.io/worldclock/) | Shows the current time in major cities around the world, with your own region first and rearrangeable cards |
 
 Note: In Brave on mobile, the tools may not work properly unless Shields (the lion icon) are turned off.
+
+#### Data Sites
+
+Sites that collect data (live streams, sports, daily anniversaries) and present it in an easy-to-browse form.
+
+| Site | Description |
+| --- | --- |
+| [LiveScope](https://livescope.pages.dev/) | Live stream info portal (Twitch/Kick/TwitCasting/FC2) |
+| [LiveScope World](https://daigorou-addon.github.io/livescope-world/) | Detailed Twitch/Kick rankings (worldwide edition) |
+| [SumoScope](https://daigorou-addon.github.io/sumo-scope/) | Sumo rankings, results, bouts and wrestler stats |
+| [MLBScopeJAPAN](https://daigorou-addon.github.io/mlb-scope-japan/) | Stats and rankings of Japan-born MLB players |
+| [DayScope](https://daigorou-addon.github.io/day-scope/) | Anniversaries, events and births for a full year |
 
 #### Chrome Extensions
 
@@ -114,6 +146,7 @@ Install with one click from the Chrome Web Store.
 | [X Repost Collapser](https://chromewebstore.google.com/detail/hnbjoaecldhkombolofpclgllfpgfhhi) | Collapse reposts on the X (Twitter) timeline |
 | [PPP Live Alert](https://chromewebstore.google.com/detail/ghkobnmkiieaaolppjlgbmhbdlnjgfjc) | Get notified of YouTube / Kick / Twitch / FC2 streams |
 | [Live Comment Search](https://chromewebstore.google.com/detail/ccbcmlofkmamdbfabkmjmnmbmikjnodb) | Search comments on YouTube / Twitch / Kick / FC2 |
+| [Pet Buddy](https://chromewebstore.google.com/detail/ogliaemcpnepgocgphenpnagfphbmfgk) | Keep and raise pets right on your browser screen |
 
 #### Windows Apps
 
@@ -126,6 +159,7 @@ Free to download from GitHub Releases.
 | [RelationGraph](https://github.com/daigorou-addon/RelationGraph/releases) | Relationship diagram maker (desktop version) |
 | [BracketMaker](https://github.com/daigorou-addon/BracketMaker/releases) | Tournament bracket maker (desktop version) |
 | [FloorPlanStudio](https://github.com/daigorou-addon/FloorPlanStudio/releases) | Floor plan maker (desktop version) |
+| [DeskPet](https://github.com/daigorou-addon/DeskPet/releases) | Keep a cat on your desktop |
 
 ### About the site
 
