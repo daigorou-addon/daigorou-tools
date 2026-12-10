@@ -33,6 +33,7 @@ Daigorou-Tools は、自作のWebツール・Chrome拡張機能・Windowsソフ�
 | [Textbox](https://daigorou-addon.github.io/textbox/) | 文字数カウント・全角半角/半角カナ変換・文字装飾・縦書き画像化・ふりがな付けができるテキストツール集 |
 | [PDF Tools（PDFツール）](https://daigorou-addon.github.io/pdf-tools/) | PDFの結合・分割・回転・画像変換などをブラウザ内で処理するツール集 |
 | [WorldClock（世界時計）](https://daigorou-addon.github.io/worldclock/) | 世界の主要都市の現在時刻を一覧表示。自分の地域を先頭に表示し、カードの並べ替えもできるツール |
+| [LuckyDays（吉日・六曜カレンダー）](https://daigorou-addon.github.io/luckydays/) | 六曜と一粒万倍日・天赦日などの吉日を確認でき、目的に合ったおすすめの日をランキング表示するカレンダー |
 
 ※スマホのBraveブラウザでは、シールド（ライオンマーク）をオフにしないと正常に動作しない場合があります。
 
@@ -119,6 +120,7 @@ No install or upload needed. Everything is processed in your browser and nothing
 | [Textbox](https://daigorou-addon.github.io/textbox/) | A set of text tools: character counter, full-width/half-width and half-width kana conversion, text decoration, vertical-text images and furigana |
 | [PDF Tools](https://daigorou-addon.github.io/pdf-tools/) | PDF tools to merge, split, rotate and convert pages to images, all processed in your browser |
 | [WorldClock](https://daigorou-addon.github.io/worldclock/) | Shows the current time in major cities around the world, with your own region first and rearrangeable cards |
+| [LuckyDays](https://daigorou-addon.github.io/luckydays/) | An auspicious-days calendar showing rokuyo and lucky days such as Ichiryu Manbaibi and Tenshanichi, with recommended days ranked by occasion |
 
 Note: In Brave on mobile, the tools may not work properly unless Shields (the lion icon) are turned off.
 
