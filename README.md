@@ -32,8 +32,10 @@ Daigorou-Tools は、自作のWebツール・Chrome拡張機能・Windowsソフ�
 | [LuckyDraw（各種抽選ツール）](https://daigorou-addon.github.io/lucky-draw/) | ルーレット・あみだくじ・レース・くじ引き・ダーツ・スロット・チーム分けができる抽選ツール集 |
 | [Textbox](https://daigorou-addon.github.io/textbox/) | 文字数カウント・全角半角/半角カナ変換・文字装飾・縦書き画像化・ふりがな付けができるテキストツール集 |
 | [PDF Tools（PDFツール）](https://daigorou-addon.github.io/pdf-tools/) | PDFの結合・分割・回転・画像変換などをブラウザ内で処理するツール集 |
-| [WorldClock（世界時計）](https://daigorou-addon.github.io/worldclock/) | 世界の主要都市の現在時刻を一覧表示。自分の地域を先頭に表示し、カードの並べ替えもできるツール |
+| [PaperSheetMaker（印刷用紙メーカー）](https://daigorou-addon.github.io/paper-sheet-maker/) | 方眼・原稿用紙・五線譜・履歴書・漢字練習帳などの印刷用紙を作って、印刷・PNG保存ができるツール |
 | [LuckyDays（吉日・六曜カレンダー）](https://daigorou-addon.github.io/luckydays/) | 六曜と一粒万倍日・天赦日などの吉日を確認でき、目的に合ったおすすめの日をランキング表示するカレンダー |
+| [WorldClock（世界時計）](https://daigorou-addon.github.io/worldclock/) | 世界の主要都市の現在時刻を一覧表示。自分の地域を先頭に表示し、カードの並べ替えもできるツール |
+| [Meireki Uranai（名暦占い）](https://daigorou-addon.github.io/meireki-uranai/) | 姓名判断・相性・今日の運勢・数秘術・九星気学を、計算の過程つきで占えるツール |
 
 ※スマホのBraveブラウザでは、シールド（ライオンマーク）をオフにしないと正常に動作しない場合があります。
 
@@ -119,8 +121,10 @@ No install or upload needed. Everything is processed in your browser and nothing
 | [LuckyDraw](https://daigorou-addon.github.io/lucky-draw/) | Draw tools: roulette, ladder lottery, race, lucky draw, darts, slots and team splitting |
 | [Textbox](https://daigorou-addon.github.io/textbox/) | A set of text tools: character counter, full-width/half-width and half-width kana conversion, text decoration, vertical-text images and furigana |
 | [PDF Tools](https://daigorou-addon.github.io/pdf-tools/) | PDF tools to merge, split, rotate and convert pages to images, all processed in your browser |
-| [WorldClock](https://daigorou-addon.github.io/worldclock/) | Shows the current time in major cities around the world, with your own region first and rearrangeable cards |
+| [PaperSheetMaker](https://daigorou-addon.github.io/paper-sheet-maker/) | Make printable graph paper, manuscript paper, staff paper, a résumé sheet, kanji practice sheets and more, then print or save as PNG |
 | [LuckyDays](https://daigorou-addon.github.io/luckydays/) | An auspicious-days calendar showing rokuyo and lucky days such as Ichiryu Manbaibi and Tenshanichi, with recommended days ranked by occasion |
+| [WorldClock](https://daigorou-addon.github.io/worldclock/) | Shows the current time in major cities around the world, with your own region first and rearrangeable cards |
+| [Meireki Uranai](https://daigorou-addon.github.io/meireki-uranai/) | Five fortune-telling methods — name divination, compatibility, daily fortune, numerology and nine-star ki — with the calculation steps shown |
 
 Note: In Brave on mobile, the tools may not work properly unless Shields (the lion icon) are turned off.
 
