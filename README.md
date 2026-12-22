@@ -50,7 +50,7 @@ Daigorou-Tools は、自作のWebツール・Chrome拡張機能・Windowsソフ�
 | [SumoScope](https://daigorou-addon.github.io/sumo-scope/) | 大相撲の番付・星取表・取組・力士の成績 |
 | [MLBScopeJAPAN](https://daigorou-addon.github.io/mlb-scope-japan/) | 日本生まれのメジャーリーガーの成績・ランキング |
 | [今日は何の日スコープ](https://daigorou-addon.github.io/day-scope/) | その日の記念日・出来事・生まれた人を1年分 |
-| [WikiScope](https://daigorou-addon.github.io/wikiscope/) | 日本語版Wikipediaの人気記事ランキング（昨日・週間・月間・急上昇） |
+| [WikiScope](https://daigorou-addon.github.io/wikiscope/) | Wikipedia人気記事ランキング |
 
 #### Chrome拡張機能
 
@@ -140,7 +140,7 @@ Sites that collect data (live streams, sports, daily anniversaries) and present 
 | [SumoScope](https://daigorou-addon.github.io/sumo-scope/) | Sumo rankings, results, bouts and wrestler stats |
 | [MLBScopeJAPAN](https://daigorou-addon.github.io/mlb-scope-japan/) | Stats and rankings of Japan-born MLB players |
 | [DayScope](https://daigorou-addon.github.io/day-scope/) | Anniversaries, events and births for a full year |
-| [WikiScope](https://daigorou-addon.github.io/wikiscope/) | Most-viewed articles on Japanese Wikipedia (daily, weekly, monthly, rising) |
+| [WikiScope](https://daigorou-addon.github.io/wikiscope/) | Top Japanese Wikipedia articles |
 
 #### Chrome Extensions
 
