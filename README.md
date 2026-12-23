@@ -51,6 +51,7 @@ Daigorou-Tools は、自作のWebツール・Chrome拡張機能・Windowsソフ�
 | [MLBScopeJAPAN](https://daigorou-addon.github.io/mlb-scope-japan/) | 日本生まれのメジャーリーガーの成績・ランキング |
 | [今日は何の日スコープ](https://daigorou-addon.github.io/day-scope/) | その日の記念日・出来事・生まれた人を1年分 |
 | [WikiScope](https://daigorou-addon.github.io/wikiscope/) | Wikipedia人気記事ランキング |
+| [ShareScope](https://daigorou-addon.github.io/sharescope/) | ブラウザ・OS利用率ランキング |
 
 #### Chrome拡張機能
 
@@ -141,6 +142,7 @@ Sites that collect data (live streams, sports, daily anniversaries) and present 
 | [MLBScopeJAPAN](https://daigorou-addon.github.io/mlb-scope-japan/) | Stats and rankings of Japan-born MLB players |
 | [DayScope](https://daigorou-addon.github.io/day-scope/) | Anniversaries, events and births for a full year |
 | [WikiScope](https://daigorou-addon.github.io/wikiscope/) | Top Japanese Wikipedia articles |
+| [ShareScope](https://daigorou-addon.github.io/sharescope/) | Browser and OS usage share rankings |
 
 #### Chrome Extensions
 
